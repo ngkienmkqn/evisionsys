@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { 
+import {
   Camera,
   Server,
   Video,
@@ -21,6 +21,12 @@ import {
   Award,
   Headphones,
   Zap,
+  Network,
+  BatteryCharging,
+  MonitorDot,
+  Cable,
+  CircuitBoard,
+  ServerCog,
 } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
@@ -109,7 +115,79 @@ const products: Product[] = [
     href: "/solutions/security-camera",
     image: imgNvrStorage,
   },
-  
+  {
+    id: "server-rack",
+    icon: ServerCog,
+    title: "Server & Rack Systems",
+    category: "hardware",
+    tagline: "Data Center Infrastructure",
+    description: "Enterprise rack-mount servers and enclosures for command centers, data processing, and centralized management.",
+    includes: ["Rack Mount Servers", "19\" Standard Racks", "Cooling Systems", "Cable Management"],
+    deployment: "Data center / Server room",
+    warranty: "3-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "network-switches",
+    icon: Network,
+    title: "Network Switches & Infrastructure",
+    category: "hardware",
+    tagline: "Managed Network Equipment",
+    description: "Enterprise-grade managed switches, PoE switches, and network infrastructure for surveillance and IT systems.",
+    includes: ["PoE / PoE+ Support", "Layer 2/3 Managed", "VLAN & QoS", "SFP+ Uplinks"],
+    deployment: "On-site installation",
+    warranty: "3-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "workstation-pc",
+    icon: Monitor,
+    title: "Workstation PCs",
+    category: "hardware",
+    tagline: "High-Performance Computers",
+    description: "Pre-configured high-performance workstations for video analysis, forensic processing, and operator stations.",
+    includes: ["Intel i7/i9/Xeon", "32–128GB RAM", "SSD + HDD Storage", "Dedicated GPU"],
+    deployment: "Office / Lab",
+    warranty: "3-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "ups-power",
+    icon: BatteryCharging,
+    title: "UPS & Power Protection",
+    category: "hardware",
+    tagline: "Uninterruptible Power Supply",
+    description: "UPS systems and power protection units to ensure continuous operation of critical security infrastructure.",
+    includes: ["Online / Line-interactive", "1–10 kVA Options", "Battery Backup", "Surge Protection"],
+    deployment: "On-site installation",
+    warranty: "2-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "display-monitors",
+    icon: MonitorDot,
+    title: "Professional Displays",
+    category: "hardware",
+    tagline: "Monitoring & Video Wall",
+    description: "Professional-grade monitors and video wall displays for command centers, control rooms, and monitoring stations.",
+    includes: ["4K / Full HD", "24/7 Operation", "Narrow Bezel", "HDMI / DP / VGA"],
+    deployment: "Control room / Office",
+    warranty: "3-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "components-accessories",
+    icon: CircuitBoard,
+    title: "Components & Accessories",
+    category: "hardware",
+    tagline: "Computer Parts & Cables",
+    description: "Computer components, peripherals, and accessories — RAM, SSDs, HDDs, cables, adapters, and mounting hardware.",
+    includes: ["RAM / SSD / HDD", "Network Cables (Cat6/6A)", "Power Cables & Adapters", "Mounting & Brackets"],
+    deployment: "Ready to ship",
+    warranty: "1–3 year manufacturer warranty",
+    href: "/contact",
+  },
+
   // Software
   {
     id: "cyberwatch-sw",
