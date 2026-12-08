@@ -10,7 +10,6 @@ import {
   Camera,
   Server,
   Video,
-  AudioLines,
   Package,
   Wrench,
   GraduationCap,
@@ -18,9 +17,9 @@ import {
   ScanFace,
   CarFront,
   TrafficCone,
-  Share2,
   Cpu,
   Monitor,
+  MonitorDot,
 } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
@@ -69,6 +68,20 @@ const turnkeySystems = [
     title: "Video Intelligence Bundle",
     description: "Pre-configured Video X system with dedicated workstation/server for AI video analytics.",
     includes: ["Workstation/Server", "Video X License", "Connectors", "Training"],
+    href: "/products?category=bundles",
+  },
+  {
+    icon: Server,
+    title: "Server Room Bundle",
+    description: "Turnkey server room with rack servers, storage, switches, UPS, cooling, and structured cabling.",
+    includes: ["Rack Servers", "Storage Server", "Switches", "UPS + Cooling"],
+    href: "/products?category=bundles",
+  },
+  {
+    icon: MonitorDot,
+    title: "Command Center Bundle",
+    description: "Complete control room with video wall, operator workstations, wall controller, and backend servers.",
+    includes: ["Video Wall", "Workstations", "Wall Controller", "Servers"],
     href: "/products?category=bundles",
   },
 ];
