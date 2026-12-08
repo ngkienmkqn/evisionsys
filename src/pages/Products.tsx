@@ -26,6 +26,8 @@ import {
   Cpu,
   Database,
   Factory,
+  Server,
+  Layers,
 } from "lucide-react";
 import { Layout } from "@/components/layout/Layout";
 import { Button } from "@/components/ui/button";
@@ -133,6 +135,30 @@ const products: Product[] = [
     includes: ["24–60 Drive Bays", "RAID 5/6/10", "10/25GbE & Fibre Channel", "Snapshots & Replication"],
     deployment: "Data center / Server room",
     warranty: "3-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "tower-servers",
+    icon: Server,
+    title: "Tower Servers",
+    category: "hardware",
+    tagline: "Office & Small Business",
+    description: "Quiet, compact tower servers for offices and branches — file sharing, accounting, email, and business applications without a server room.",
+    includes: ["Intel Xeon E / Silver", "32–256GB ECC RAM", "4–8 Hot-swap Bays", "Quiet Operation", "Windows / Linux"],
+    deployment: "Office / Branch",
+    warranty: "3-year hardware warranty",
+    href: "/contact",
+  },
+  {
+    id: "hci-servers",
+    icon: Layers,
+    title: "Hyperconverged Servers (HCI)",
+    category: "hardware",
+    tagline: "Virtualization Platform",
+    description: "Clustered servers combining compute, storage, and networking in one platform to run virtual machines with high availability.",
+    includes: ["3–8 Node Clusters", "VMware / Proxmox / Hyper-V", "Built-in Failover", "Scale-out Storage"],
+    deployment: "Data center / Server room",
+    warranty: "3-year on-site warranty",
     href: "/contact",
   },
   {
