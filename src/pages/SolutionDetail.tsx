@@ -18,7 +18,6 @@ import {
   Camera,
   Server,
   Video,
-  AudioLines,
   Home,
   Warehouse,
   ParkingCircle,
@@ -28,7 +27,6 @@ import {
   ScanFace,
   CarFront,
   TrafficCone,
-  Share2,
   Monitor,
   HardDrive,
   Wrench,
@@ -50,30 +48,20 @@ import imgCyberwatchSoc from "@/assets/sol-cyberwatch-soc.png";
 import imgSecCameraHero from "@/assets/sol-security-camera-hero.png";
 import imgSecCameraInstall from "@/assets/sol-security-camera-install.png";
 import imgSecCameraMobile from "@/assets/sol-security-camera-mobile.png";
-import imgForensicsHero from "@/assets/sol-forensics-hero.png";
-import imgForensicsExtraction from "@/assets/sol-forensics-extraction.png";
 import imgVideoxDashboard from "@/assets/sol-videox-dashboard.png";
 import imgVideoxSearch from "@/assets/sol-videox-search.png";
-import imgNeoInsightsHero from "@/assets/sol-neo-insights-hero.png";
 import imgFaceRecLive from "@/assets/sol-face-recognition-live.png";
 import imgAnprHighway from "@/assets/sol-anpr-highway.png";
 import imgAnprDashboard from "@/assets/sol-anpr-dashboard.png";
 import imgTrafficViolation from "@/assets/sol-traffic-violation.png";
-import imgNeoCollectGraph from "@/assets/sol-neo-collect-graph.png";
 import imgEdgeComputeDeploy from "@/assets/sol-edge-compute-deploy.png";
 // New batch — expanded galleries
 import imgCameraLineup from "@/assets/sol-camera-lineup.png";
 import imgCameraNightvision from "@/assets/sol-camera-nightvision.png";
 import imgCameraNvrRack from "@/assets/sol-camera-nvr-rack.png";
-import imgForensicsPelican from "@/assets/sol-forensics-pelican.png";
-import imgForensicsReport from "@/assets/sol-forensics-report.png";
-import imgForensicsDevices from "@/assets/sol-forensics-devices.png";
 import imgVideoxHeatmap from "@/assets/sol-videox-heatmap.png";
 import imgVideoxMulticam from "@/assets/sol-videox-multicam.png";
 import imgVideoxFaceSearch from "@/assets/sol-videox-face-search.png";
-import imgNeoSpeakerTimeline from "@/assets/sol-neo-speaker-timeline.png";
-import imgNeoTranslation from "@/assets/sol-neo-translation.png";
-import imgNeoVoiceprint from "@/assets/sol-neo-voiceprint.png";
 import imgCyberNetworkMap from "@/assets/sol-cyber-network-map.png";
 import imgCyberIncident from "@/assets/sol-cyber-incident.png";
 import imgCyberCompliance from "@/assets/sol-cyber-compliance.png";
@@ -83,16 +71,11 @@ import imgAnprParking from "@/assets/sol-anpr-parking.png";
 import imgAnprDatabase from "@/assets/sol-anpr-database.png";
 import imgTrafficEvidence from "@/assets/sol-traffic-evidence.png";
 import imgTrafficIntersection from "@/assets/sol-traffic-intersection.png";
-import imgCollectEntity from "@/assets/sol-collect-entity.png";
-import imgCollectTimeline from "@/assets/sol-collect-timeline.png";
-import imgCollectReport from "@/assets/sol-collect-report.png";
 import imgEdgeManagement from "@/assets/sol-edge-management.png";
 import imgEdgeOutdoor from "@/assets/sol-edge-outdoor.png";
 // Existing product images
 import imgSurveillanceBundle from "@/assets/product-surveillance-bundle.jpg";
-import imgForensicsBundle from "@/assets/product-forensics-bundle.jpg";
 import imgVideoIntel from "@/assets/product-video-intelligence.jpg";
-import imgNeoInsightsSw from "@/assets/software-neo-insights.png";
 import imgFaceRecSw from "@/assets/software-face-recognition.png";
 import imgAnprSystem from "@/assets/product-anpr-system.jpg";
 import imgCyberwatchSw from "@/assets/software-cyberwatch.png";
@@ -286,101 +269,6 @@ const solutionsData: Record<string, SolutionData> = {
       { question: "Can I add Video X analytics later?", answer: "Yes, Video X - Deep Insight can be integrated with your existing camera system for advanced AI analytics." }
     ]
   },
-  "portable-lab": {
-    icon: Server,
-    title: "Portable Lab/Server",
-    tagline: "Digital Forensic Solution",
-    category: "turnkey",
-    heroDescription: "Complete digital forensic solution: ruggedized workstation, extraction software, analysis tools, and reporting—deployable in the field or lab.",
-    heroImage: imgForensicsHero,
-    images: [
-      { src: imgForensicsBundle, alt: "Forensic Workstation", caption: "Ruggedized forensic workstation with integrated analysis tools" },
-      { src: imgForensicsPelican, alt: "Portable Transport Case", caption: "Military-grade Pelican case with custom foam insert for field deployment" },
-      { src: imgForensicsExtraction, alt: "Data Extraction", caption: "Professional data extraction from mobile devices and storage media" },
-      { src: imgForensicsDevices, alt: "Extraction Equipment", caption: "Complete forensic toolkit: write-blockers, adapters, SIM readers, and chip-off tools" },
-      { src: imgForensicsReport, alt: "Report Generation", caption: "Automated forensic report generation with evidence chain documentation" },
-      { src: imgForensicsHero, alt: "Forensics Laboratory", caption: "Complete digital forensics lab setup with evidence handling" },
-    ],
-    problem: [
-      "Digital forensic investigations require specialized equipment that is often expensive, bulky, and difficult to deploy in field conditions. Investigators need to extract data quickly without compromising evidence integrity.",
-      "The variety of storage formats, file systems, and video codecs makes data extraction complex. Traditional solutions require multiple tools and expertise to handle different device types.",
-      "Our Portable Lab provides a complete, configurable forensic workstation that supports a wide range of data sources and formats, enabling rapid extraction and analysis anywhere."
-    ],
-    howItWorks: [
-      { step: "01", title: "Connect", description: "Attach target storage devices via multiple interface options." },
-      { step: "02", title: "Extract", description: "Create forensically sound images and extract data without modification." },
-      { step: "03", title: "Analyze", description: "View and analyze extracted data with built-in viewers and tools." },
-      { step: "04", title: "Convert", description: "Convert files between formats for playback and evidence presentation." },
-      { step: "05", title: "Report", description: "Generate comprehensive reports in PDF and Excel formats." }
-    ],
-    features: [
-      {
-        category: "Data Extraction",
-        items: ["Hard disk, SSD, USB, SD card support", "Drone and camera memory extraction", "Mobile device data recovery", "RAID array reconstruction", "Encrypted drive handling"]
-      },
-      {
-        category: "Format Support",
-        items: ["Video codecs: H.264, H.265, MPEG4, M-JPEG", "File systems: FAT, NTFS, exFAT, HFS+, EXT3/4", "Proprietary formats: HIKVISION, DHFS4.1, VDFS", "XFS, F2FS, TAT16 support", "Automatic format detection"]
-      },
-      {
-        category: "Analysis Tools",
-        items: ["Built-in video player", "File viewer for documents and images", "HEX viewer for raw data analysis", "Data sorting and categorization", "Advanced search functionality"]
-      }
-    ],
-    outcomes: [
-      { value: "12TB+", label: "Storage capacity" },
-      { value: "350+", label: "Formats supported" },
-      { value: "100%", label: "Evidence integrity" },
-      { value: "24h", label: "Field deployment ready" }
-    ],
-    useCases: [
-      { icon: Scale, title: "Law Enforcement", description: "Criminal investigations requiring rapid, on-site data extraction and chain of custody preservation." },
-      { icon: Building2, title: "Corporate Investigations", description: "Internal fraud investigations, HR inquiries, and compliance audits." },
-      { icon: FileSearch, title: "Insurance Claims", description: "Digital evidence collection for accident reconstruction and fraud detection." },
-      { icon: Landmark, title: "Legal Proceedings", description: "eDiscovery and evidence preparation for litigation support." },
-      { icon: Factory, title: "Incident Response", description: "Rapid deployment for cybersecurity breach investigations." },
-      { icon: Users, title: "Consulting Services", description: "Forensic analysis services for clients requiring expert investigation." }
-    ],
-    deployment: [
-      { title: "Portable Unit", description: "Ruggedized case for field deployment with all components included." },
-      { title: "Lab Configuration", description: "Desktop setup optimized for high-volume processing." },
-      { title: "Custom Build", description: "Hardware and software configured to specific requirements." },
-      { title: "Training Included", description: "Comprehensive training on forensic procedures and tool usage." }
-    ],
-    includedHardware: [
-      { title: "Workstation Specs", items: ["Intel i7 13th Generation CPU", "32GB DDR5 RAM", "500GB NVMe SSD (OS)", "3x 4TB HDD (data storage)", "Windows 11 Professional"] },
-      { title: "Connectivity", items: ["USB 3.2 Gen 2 ports", "USB-C / Thunderbolt 4", "SD/microSD card readers", "SATA/IDE adapters", "Write-blocker hardware"] },
-      { title: "Enclosure", items: ["Ruggedized transport case", "Built-in display (optional)", "Battery backup (optional)", "Portable printer (optional)"] }
-    ],
-    includedSoftware: [
-      { title: "Forensic Tools", items: ["Data extraction engine", "Multi-format video player", "File viewer suite", "HEX editor", "Hash verification tools"] },
-      { title: "Reporting", items: ["PDF report generator", "Excel export", "Evidence chain documentation", "Case management", "Audit logging"] }
-    ],
-    implementation: [
-      { title: "Configuration", description: "System setup and software installation according to your requirements." },
-      { title: "Calibration", description: "Hardware verification and write-blocker testing." },
-      { title: "Training", description: "2-day hands-on training covering all forensic procedures." },
-      { title: "Certification", description: "Documentation package for chain of custody requirements." }
-    ],
-    warranty: {
-      hardware: "3-year warranty on workstation components",
-      software: "1-year software updates and support",
-      sla: "Business hours support with remote assistance"
-    },
-    configurations: [
-      { name: "Field Kit", description: "Compact, portable configuration for on-site investigations.", recommended: false },
-      { name: "Standard Lab", description: "Full-featured workstation for lab-based analysis.", recommended: true },
-      { name: "High-Volume", description: "Multi-drive processing for large-scale investigations.", recommended: false }
-    ],
-    faqs: [
-      { question: "What are the hardware specifications?", answer: "Intel i7 13th generation CPU, 32GB RAM, 500GB SSD for OS, and 3x 4TB HDD for data storage, running Windows 11." },
-      { question: "Is data extraction forensically sound?", answer: "Yes, the system creates bit-by-bit copies with hash verification to maintain evidence integrity and chain of custody." },
-      { question: "Can it handle encrypted drives?", answer: "The system supports various encryption detection and, where legally permitted and keys are available, decryption capabilities." },
-      { question: "How portable is the unit?", answer: "The system is housed in a ruggedized case weighing approximately 15kg, suitable for vehicle transport and field deployment." },
-      { question: "What training is provided?", answer: "We provide comprehensive 2-day training on system operation, forensic procedures, and evidence handling best practices." },
-      { question: "Can the configuration be customized?", answer: "Yes, hardware and software can be configured according to specific customer requirements and use cases." }
-    ]
-  },
   "video-x-deep-insight": {
     icon: Video,
     title: "Video X - Deep Insight",
@@ -473,99 +361,6 @@ const solutionsData: Record<string, SolutionData> = {
       { question: "What languages are supported?", answer: "The interface supports German, English, French, Vietnamese, Japanese, Korean, Chinese, and more." },
       { question: "Is internet connection required?", answer: "No, Video X operates entirely offline for security-sensitive environments." },
       { question: "Can I get a pre-configured hardware appliance?", answer: "Yes, we offer pre-configured workstations and servers with Video X installed and ready to use." }
-    ]
-  },
-  "neo-insights": {
-    icon: AudioLines,
-    title: "Neo Insights",
-    tagline: "Voice Recognition & Analysis Platform",
-    category: "hybrid",
-    heroDescription: "AI voice recognition, transcription, and speaker identification. Available as software or bundled with dedicated workstation/server.",
-    heroImage: imgNeoInsightsHero,
-    images: [
-      { src: imgNeoInsightsSw, alt: "Voice Analysis Interface", caption: "Real-time voice transcription with speaker identification" },
-      { src: imgNeoSpeakerTimeline, alt: "Speaker Diarization", caption: "Color-coded speaker timeline with synchronized transcript and keyword extraction" },
-      { src: imgNeoVoiceprint, alt: "Voice Biometric Comparison", caption: "Forensic voice comparison with spectrogram analysis and match confidence scoring" },
-      { src: imgNeoTranslation, alt: "Multi-Language Translation", caption: "Real-time transcription and translation across 40+ languages with entity detection" },
-      { src: imgNeoInsightsHero, alt: "Analyst Workstation", caption: "Dedicated voice intelligence analyst workstation with dual-monitor setup" },
-    ],
-    problem: [
-      "Organizations deal with vast amounts of audio and video content that needs to be searched, transcribed, and analyzed. Manual transcription is slow, expensive, and cannot identify speakers or detect sensitive content.",
-      "Traditional transcription services don't provide speaker identification, entity extraction, or content analysis. Critical information buried in hours of recordings remains inaccessible.",
-      "Neo Insights uses AI to automatically transcribe, identify speakers, detect sensitive content, and extract entities from audio—transforming unstructured audio into searchable, actionable intelligence."
-    ],
-    howItWorks: [
-      { step: "01", title: "Ingest", description: "Upload audio, video, or image files containing speech." },
-      { step: "02", title: "Transcribe", description: "AI converts speech to text with speaker identification." },
-      { step: "03", title: "Analyze", description: "Extract entities, detect sentiment, and flag sensitive content." },
-      { step: "04", title: "Translate", description: "Automatically translate content to Vietnamese or other languages." },
-      { step: "05", title: "Export", description: "Generate searchable transcripts and analysis reports." }
-    ],
-    features: [
-      {
-        category: "Voice Processing",
-        items: ["Voice-to-text transcription", "Speaker identification and labeling", "Voice library development", "Multi-speaker separation", "Accent and dialect handling"]
-      },
-      {
-        category: "Content Analysis",
-        items: ["Negative content detection", "Reflective content identification", "Block keyword detection", "Entity extraction (nouns, names)", "Text nuance analysis"]
-      },
-      {
-        category: "Language & Translation",
-        items: ["Automatic Vietnamese translation", "Multi-language transcription", "Real-time processing", "Custom terminology support", "Searchable transcript database"]
-      }
-    ],
-    outcomes: [
-      { value: "95%+", label: "Transcription accuracy" },
-      { value: "50x", label: "Faster than manual" },
-      { value: "100+", label: "Languages supported" },
-      { value: "Real-time", label: "Processing speed" }
-    ],
-    useCases: [
-      { icon: Scale, title: "Legal & Compliance", description: "Transcribe depositions, hearings, and compliance recordings with speaker identification." },
-      { icon: Landmark, title: "Law Enforcement", description: "Process interview recordings, wiretaps, and surveillance audio." },
-      { icon: Building2, title: "Corporate", description: "Meeting transcription, call center analysis, and training documentation." },
-      { icon: HeartPulse, title: "Healthcare", description: "Medical dictation, patient consultations, and clinical documentation." },
-      { icon: GraduationCap, title: "Education", description: "Lecture transcription, research interviews, and accessibility services." },
-      { icon: Users, title: "Media & Broadcasting", description: "Subtitle generation, content indexing, and archive searchability." }
-    ],
-    deployment: [
-      { title: "Desktop Application", description: "Install on Windows workstations for individual use." },
-      { title: "Server Edition", description: "High-volume processing for enterprise environments." },
-      { title: "API Integration", description: "Integrate transcription into existing workflows." },
-      { title: "Custom Libraries", description: "Build organization-specific voice and terminology libraries." }
-    ],
-    includedHardware: [
-      { title: "Workstation Option", items: ["Intel i7/i9 processor", "32GB RAM", "GPU acceleration support", "SSD storage", "Windows 11 Pro"] },
-      { title: "Server Option", items: ["Multi-core Xeon processor", "64GB+ RAM", "NVMe storage array", "High-throughput audio input", "Redundant configuration"] }
-    ],
-    includedSoftware: [
-      { title: "Neo Insights Platform", items: ["Voice-to-text engine", "Speaker identification", "Content analysis module", "Translation engine", "Search interface"] },
-      { title: "Management", items: ["Voice library management", "User/role access control", "Case/project organization", "Export and reporting", "Audit logging"] }
-    ],
-    implementation: [
-      { title: "Installation", description: "Software installation and initial configuration." },
-      { title: "Voice Library Setup", description: "Build initial voice libraries for speaker identification." },
-      { title: "Training", description: "User training on transcription workflow and analysis tools." },
-      { title: "Integration", description: "API setup for workflow integration (if needed)." }
-    ],
-    warranty: {
-      hardware: "3-year warranty (if hardware bundle selected)",
-      software: "1-year software updates and support",
-      sla: "Business hours support, extended options available"
-    },
-    configurations: [
-      { name: "Software Only", description: "License for installation on customer hardware.", recommended: false },
-      { name: "Workstation Bundle", description: "Pre-configured workstation ready to run.", recommended: true },
-      { name: "Server Bundle", description: "High-volume server deployment.", recommended: false }
-    ],
-    faqs: [
-      { question: "What audio formats are supported?", answer: "We support all major audio formats including MP3, WAV, M4A, FLAC, and audio tracks from video files." },
-      { question: "How does speaker identification work?", answer: "The system learns voice characteristics and can identify previously registered speakers. New speakers are automatically separated and can be labeled for future recognition." },
-      { question: "What is negative content detection?", answer: "AI analyzes transcribed text to identify potentially harmful, offensive, or policy-violating content based on configurable keyword lists and sentiment analysis." },
-      { question: "Can it handle multiple languages in one file?", answer: "Yes, the system can detect language changes within a single recording and transcribe each segment in its respective language." },
-      { question: "Is processing done locally or in the cloud?", answer: "Both options are available. On-premises processing ensures data never leaves your network. Server bundles include all necessary hardware." },
-      { question: "Can I get a ready-to-run hardware bundle?", answer: "Yes, we offer pre-configured workstations and servers with Neo Insights installed and optimized for immediate use." }
     ]
   },
   "face-recognition": {
@@ -850,98 +645,6 @@ const solutionsData: Record<string, SolutionData> = {
       { question: "How does it integrate with enforcement systems?", answer: "We provide API integration with notice generation, fine management, and court systems." },
       { question: "What about privacy concerns?", answer: "The system captures only violation events, not continuous surveillance. Data retention follows local regulations." },
       { question: "Who provides ongoing maintenance?", answer: "We offer maintenance packages including calibration, cleaning, firmware updates, and hardware replacement." }
-    ]
-  },
-  "neo-collect": {
-    icon: Share2,
-    title: "NEO Collect",
-    tagline: "Social Media Network Analysis",
-    category: "hybrid",
-    heroDescription: "Social media intelligence platform for network analysis, entity extraction, and relationship mapping. Available as software or bundled with secure analyst workstation.",
-    heroImage: imgNeoCollectGraph,
-    images: [
-      { src: imgNeoCollectGraph, alt: "Network Analysis Graph", caption: "Interactive social network graph with entity relationship mapping" },
-      { src: imgCollectEntity, alt: "Entity Intelligence Profile", caption: "Comprehensive entity dossier with social accounts, contacts, and activity timeline" },
-      { src: imgCollectTimeline, alt: "Investigation Timeline", caption: "Chronological case timeline with multi-source intelligence events" },
-      { src: imgCollectReport, alt: "Intelligence Report", caption: "Automated OSINT report generation with network visualizations and evidence attachments" },
-    ],
-    problem: [
-      "Investigators and analysts need to understand connections between entities across social media platforms. Manual analysis is impossibly slow for the volume of data involved.",
-      "Without proper tools, critical relationships and patterns remain hidden. Analysts cannot visualize networks, track influence, or identify communities at scale.",
-      "NEO Collect automates data collection, entity extraction, and relationship mapping—enabling analysts to uncover insights and document findings efficiently."
-    ],
-    howItWorks: [
-      { step: "01", title: "Collect", description: "Gather data from social media sources (compliance with platform policies)." },
-      { step: "02", title: "Extract", description: "AI identifies entities: people, organizations, locations, events." },
-      { step: "03", title: "Map", description: "Build relationship graphs showing connections and influence." },
-      { step: "04", title: "Analyze", description: "Visualize communities, centrality, and network patterns." },
-      { step: "05", title: "Report", description: "Document findings with exports and case management." }
-    ],
-    features: [
-      {
-        category: "Data Collection",
-        items: ["Social media connectors", "Keyword/hashtag monitoring", "Profile data gathering", "Historical data retrieval", "Compliance-first approach"]
-      },
-      {
-        category: "Analysis Engine",
-        items: ["Entity extraction (NER)", "Relationship mapping", "Graph visualization", "Community detection", "Centrality/influence scoring"]
-      },
-      {
-        category: "Case Management",
-        items: ["Case/project workspaces", "Tagging and notes", "Export and reporting", "Role-based access", "Audit logging"]
-      }
-    ],
-    outcomes: [
-      { value: "10x", label: "Faster analysis" },
-      { value: "1000s", label: "Entities per case" },
-      { value: "Visual", label: "Network graphs" },
-      { value: "Secure", label: "On-premises option" }
-    ],
-    useCases: [
-      { icon: Scale, title: "Investigations", description: "Criminal investigations requiring social network analysis and evidence." },
-      { icon: Shield, title: "Threat Intelligence", description: "Monitor threat actors and identify network affiliations." },
-      { icon: Landmark, title: "Government/Intel", description: "National security analysis requiring secure, on-premises deployment." },
-      { icon: Building2, title: "Corporate Security", description: "Brand protection, fraud investigation, and insider threat analysis." },
-      { icon: Users, title: "Research", description: "Academic and think-tank research on social movements and networks." },
-      { icon: FileSearch, title: "Due Diligence", description: "Background checks and risk assessment for M&A or partnerships." }
-    ],
-    deployment: [
-      { title: "Software License", description: "Install on customer-provided secure infrastructure." },
-      { title: "Analyst Workstation", description: "Bundled with pre-configured, air-gapped capable workstation." },
-      { title: "Server Deployment", description: "Multi-analyst server for team environments." },
-      { title: "Training Package", description: "Analyst training on OSINT methodology and platform use." }
-    ],
-    includedHardware: [
-      { title: "Analyst Workstation", items: ["Intel i7/i9 processor", "32GB RAM", "NVMe SSD storage", "Dual monitors", "Windows 11 Pro (hardened)"] },
-      { title: "Server Option", items: ["Multi-core processor", "64GB+ RAM", "RAID storage", "Secure network configuration", "Backup solution"] }
-    ],
-    includedSoftware: [
-      { title: "NEO Collect Platform", items: ["Data collection engine", "Entity extraction AI", "Graph database", "Visualization tools", "Search interface"] },
-      { title: "Case Management", items: ["Project workspaces", "Tagging system", "Report generator", "Export tools", "User management"] }
-    ],
-    implementation: [
-      { title: "Installation", description: "Secure installation on customer infrastructure or provided workstation." },
-      { title: "Configuration", description: "Data source setup and compliance configuration." },
-      { title: "Training", description: "Analyst training on OSINT methodology and platform capabilities." },
-      { title: "Support", description: "Ongoing technical support and platform updates." }
-    ],
-    warranty: {
-      hardware: "3-year warranty (if workstation bundle selected)",
-      software: "1-year software updates and support",
-      sla: "Business hours support, secure communication channels"
-    },
-    configurations: [
-      { name: "Software Only", description: "License for customer-managed installation.", recommended: false },
-      { name: "Analyst Workstation", description: "Single-user bundle with pre-configured workstation.", recommended: true },
-      { name: "Team Server", description: "Multi-analyst deployment with centralized management.", recommended: false }
-    ],
-    faqs: [
-      { question: "What social media platforms are supported?", answer: "We support major platforms with public data access. Specific platform support depends on their API policies and terms of service." },
-      { question: "Is this compliant with platform terms of service?", answer: "We design our tools to work within platform guidelines and public data access. Compliance responsibility includes user adherence to applicable laws." },
-      { question: "Can it work in an air-gapped environment?", answer: "Yes, for sensitive deployments, the analyst workstation can operate offline after data collection phase." },
-      { question: "How is data secured?", answer: "On-premises deployment means data never leaves your network. Encrypted storage and role-based access control are included." },
-      { question: "What training is provided?", answer: "We provide analyst training covering OSINT methodology, platform features, and investigation best practices." },
-      { question: "Can I get a pre-configured workstation?", answer: "Yes, we offer analyst workstation bundles with NEO Collect pre-installed and security-hardened." }
     ]
   },
   "edge-compute": {
