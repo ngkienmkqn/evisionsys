@@ -8,7 +8,8 @@
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "vite build && HOME=$HOME/.wrangler-kanoha CLOUDFLARE_ACCOUNT_ID=a70845160d3a0d12e91ff79af05fc52a npx wrangler pages deploy dist --project-name evisionsys --branch main --commit-dirty=true"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
