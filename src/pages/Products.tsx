@@ -3,20 +3,16 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import {
   Camera,
-  Server,
   Video,
-  AudioLines,
   Shield,
   ScanFace,
   CarFront,
   TrafficCone,
-  Share2,
   ArrowRight,
   CheckCircle2,
   Package,
   Monitor,
   HardDrive,
-  Cpu,
   Handshake,
   Award,
   Headphones,
@@ -35,14 +31,12 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 
 // Product images
 import imgSurveillance from "@/assets/product-surveillance-bundle.jpg";
-import imgForensics from "@/assets/product-forensics-bundle.jpg";
 import imgAnpr from "@/assets/product-anpr-system.jpg";
 import imgVideoIntel from "@/assets/product-video-intelligence.jpg";
 import imgIpCameras from "@/assets/product-ip-cameras.png";
 import imgEdgeCompute from "@/assets/product-edge-compute.png";
 import imgNvrStorage from "@/assets/product-nvr-storage.png";
 import imgCyberwatch from "@/assets/software-cyberwatch.png";
-import imgNeoInsights from "@/assets/software-neo-insights.png";
 import imgFaceRecognition from "@/assets/software-face-recognition.png";
 
 type ProductCategory = "all" | "hardware" | "software" | "bundles";
@@ -75,19 +69,6 @@ const products: Product[] = [
     warranty: "3-year hardware warranty",
     href: "/solutions/security-camera",
     image: imgIpCameras,
-  },
-  {
-    id: "forensic-workstation",
-    icon: Server,
-    title: "Forensic Workstation",
-    category: "hardware",
-    tagline: "Digital Forensic Hardware",
-    description: "High-performance workstation configured for digital forensic extraction and analysis.",
-    includes: ["Intel i7 13th Gen", "32GB RAM", "12TB+ Storage", "Multi-interface Ports"],
-    deployment: "Portable/Lab deployment",
-    warranty: "3-year hardware warranty",
-    href: "/solutions/portable-lab",
-    image: imgForensics,
   },
   {
     id: "edge-compute",
@@ -216,31 +197,6 @@ const products: Product[] = [
     image: imgVideoIntel,
   },
   {
-    id: "neo-insights-sw",
-    icon: AudioLines,
-    title: "Neo Insights",
-    category: "software",
-    tagline: "Voice Recognition Platform",
-    description: "AI voice recognition, transcription, and speaker identification platform.",
-    includes: ["Voice-to-Text", "Speaker ID", "Content Analysis", "Translation"],
-    deployment: "On-premises / Cloud",
-    warranty: "Annual software maintenance",
-    href: "/solutions/neo-insights",
-    image: imgNeoInsights,
-  },
-  {
-    id: "neo-collect-sw",
-    icon: Share2,
-    title: "NEO Collect",
-    category: "software",
-    tagline: "Social Media Intelligence",
-    description: "Social media network analysis platform for investigations and OSINT.",
-    includes: ["Data Collection", "Entity Extraction", "Graph Visualization", "Case Management"],
-    deployment: "On-premises (recommended)",
-    warranty: "Annual software maintenance",
-    href: "/solutions/neo-collect",
-  },
-  {
     id: "face-recognition-sw",
     icon: ScanFace,
     title: "Face Recognition",
@@ -294,19 +250,6 @@ const products: Product[] = [
     image: imgSurveillance,
   },
   {
-    id: "forensics-bundle",
-    icon: Server,
-    title: "Portable Forensics Bundle",
-    category: "bundle",
-    tagline: "Field Forensic System",
-    description: "Complete portable forensic solution with workstation, extraction tools, and reporting software.",
-    includes: ["i7 Workstation", "Forensic Software Stack", "Multi-format Support", "Report Generator", "Training"],
-    deployment: "Portable/Lab",
-    warranty: "3-year HW + 1-year SW",
-    href: "/solutions/portable-lab",
-    image: imgForensics,
-  },
-  {
     id: "video-intelligence-bundle",
     icon: Monitor,
     title: "Video Intelligence Bundle",
@@ -318,19 +261,6 @@ const products: Product[] = [
     warranty: "3-year HW + 1-year SW",
     href: "/solutions/video-x-deep-insight",
     image: imgVideoIntel,
-  },
-  {
-    id: "voice-intelligence-bundle",
-    icon: Cpu,
-    title: "Voice Intelligence Bundle",
-    category: "bundle",
-    tagline: "Voice Analysis System",
-    description: "Complete Neo Insights deployment with voice library setup and configured workstation.",
-    includes: ["Dedicated Server", "Neo Insights License", "Voice Library Setup", "Deployment Package", "Training"],
-    deployment: "On-premises",
-    warranty: "3-year HW + 1-year SW",
-    href: "/solutions/neo-insights",
-    image: imgNeoInsights,
   },
   {
     id: "face-recognition-bundle",
@@ -370,18 +300,6 @@ const products: Product[] = [
     warranty: "3-year HW + 1-year SW",
     href: "/solutions/traffic-violation-monitoring",
   },
-  {
-    id: "neo-collect-bundle",
-    icon: Share2,
-    title: "NEO Collect Intelligence Bundle",
-    category: "bundle",
-    tagline: "OSINT Analyst Workstation",
-    description: "Complete social media intelligence platform with analyst workstation and data connectors.",
-    includes: ["Analyst Workstation", "NEO Collect License", "Data Connectors", "Training", "Support"],
-    deployment: "On-premises",
-    warranty: "3-year HW + 1-year SW",
-    href: "/solutions/neo-collect",
-  }
 ];
 
 const bundleAdvantages = [

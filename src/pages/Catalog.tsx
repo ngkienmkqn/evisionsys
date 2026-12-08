@@ -54,27 +54,11 @@ const catalogItems = [
     format: "PDF"
   },
   {
-    id: "portable-lab-datasheet",
-    title: "Portable Lab/Server Datasheet",
-    description: "Digital forensic solution specifications and capabilities for field and lab deployment.",
-    type: "Solution Brief",
-    size: "1.9 MB",
-    format: "PDF"
-  },
-  {
     id: "videox-datasheet",
     title: "Video X - Deep Insight Brief",
     description: "AI video analytics platform for object detection, face recognition, and intelligent surveillance.",
     type: "Solution Brief",
     size: "2.0 MB",
-    format: "PDF"
-  },
-  {
-    id: "neo-insights-datasheet",
-    title: "Neo Insights Solution Brief",
-    description: "Voice recognition and transcription platform with speaker identification and content analysis.",
-    type: "Solution Brief",
-    size: "1.8 MB",
     format: "PDF"
   },
   {

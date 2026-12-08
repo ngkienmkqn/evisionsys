@@ -54,18 +54,6 @@ const softwareSolutions = [
     description: "AI-powered video analytics with object detection and face recognition.",
     href: "/solutions/video-x-deep-insight",
   },
-  {
-    icon: AudioLines,
-    title: "Neo Insights",
-    description: "Voice recognition, transcription, and speaker identification platform.",
-    href: "/solutions/neo-insights",
-  },
-  {
-    icon: Share2,
-    title: "NEO Collect",
-    description: "Social media network analysis for investigations and OSINT.",
-    href: "/solutions/neo-collect",
-  },
 ];
 
 const turnkeySystems = [
@@ -77,24 +65,10 @@ const turnkeySystems = [
     href: "/products?category=bundles",
   },
   {
-    icon: Server,
-    title: "Portable Forensics Bundle",
-    description: "Field-ready forensic workstation with extraction tools and comprehensive reporting.",
-    includes: ["i7 Workstation", "Forensic Software", "Multi-format Support", "Report Generator"],
-    href: "/products?category=bundles",
-  },
-  {
     icon: Monitor,
     title: "Video Intelligence Bundle",
     description: "Pre-configured Video X system with dedicated workstation/server for AI video analytics.",
     includes: ["Workstation/Server", "Video X License", "Connectors", "Training"],
-    href: "/products?category=bundles",
-  },
-  {
-    icon: Cpu,
-    title: "Voice Intelligence Bundle",
-    description: "Complete Neo Insights deployment with voice library setup and configured workstation.",
-    includes: ["Dedicated Server", "Neo Insights License", "Voice Library Setup", "Deployment Package"],
     href: "/products?category=bundles",
   },
 ];
@@ -120,13 +94,6 @@ const visionAISystems = [
     category: "Traffic AI",
     description: "Automated violation detection with evidence management and case workflow.",
     href: "/solutions/traffic-violation-monitoring",
-  },
-  {
-    icon: Share2,
-    title: "NEO Collect - Network Analysis",
-    category: "OSINT",
-    description: "Social media intelligence platform for investigations and threat analysis.",
-    href: "/solutions/neo-collect",
   },
 ];
 
