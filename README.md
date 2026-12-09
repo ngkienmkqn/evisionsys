@@ -10,8 +10,6 @@ E Vision System delivers turnkey security, forensic, and AI analytics solutions 
 
 - **CyberWatch** — Real-time threat detection and response
 - **Video X – Deep Insight** — AI-powered video analytics
-- **Neo Insights** — Voice recognition and speaker identification
-- **NEO Collect** — Social media network analysis for OSINT
 - **Face Recognition** — Real-time access control and security
 - **Plate Recognition (ANPR)** — Automatic license plate recognition
 - **Traffic Violation Monitoring** — Automated violation detection
@@ -19,9 +17,7 @@ E Vision System delivers turnkey security, forensic, and AI analytics solutions 
 ### Turnkey Bundles
 
 - Smart Surveillance Bundle
-- Portable Forensics Bundle
 - Video Intelligence Bundle
-- Voice Intelligence Bundle
 
 ## Technology Partners
 

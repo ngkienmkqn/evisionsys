@@ -1,4 +1,4 @@
-import { useParams, Link } from "react-router-dom";
+import { useParams, Link, Navigate } from "react-router-dom";
 import { motion } from "framer-motion";
 import { 
   Shield, 
@@ -771,8 +771,15 @@ const defaultSolution: SolutionData = {
   ]
 };
 
+// Discontinued solutions: send old links back to the solutions list instead of
+// rendering a generic page titled from the slug.
+const removedSlugs = new Set(["neo-insights", "neo-collect", "portable-lab"]);
+
 export default function SolutionDetail() {
   const { slug } = useParams<{ slug: string }>();
+  if (slug && removedSlugs.has(slug)) {
+    return <Navigate to="/solutions" replace />;
+  }
   const solution = solutionsData[slug || ""] || { ...defaultSolution, title: slug?.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ") || "Solution" };
   const Icon = solution.icon;
   const isTurnkey = solution.category === "turnkey" || solution.category === "hybrid";
